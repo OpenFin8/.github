@@ -2,6 +2,8 @@
 
 **Secure Post-Quantum-Safe Consent-First Open Finance Platform That Heals and Scales Itself.**
 
+**Built on [Sentin8](https://sentin8.dev), which is [OpenID Certified](https://sentin8.dev/certification)** - the platform underneath this vertical is certified by the OpenID Foundation across OpenID Connect, FAPI 1.0/2.0, CIBA, OpenID4VP and OpenID4VCI (HAIP).
+
 **Website: [openfin8.dev](https://openfin8.dev/)** - the full documentation:
 per-market product pages, the generated API references, the kernel SDK
 section, and the security model.
@@ -62,7 +64,7 @@ match your operational needs.
 | **OpenFin8:UK** | United Kingdom | OBL Read/Write API v3.1.x | serving - the intent-based consent model (client-credentials staging + the 24h staged-intent sweep), the FAPI 1 Advanced ceremony + detached JWS signing (fail-closed, OB Directory trust), the `{Data, Links, Meta}` envelope + the OBL error rules, the aisp/pisp/cbpii surfaces (domestic payments, VRP with control-parameter enforcement, funds confirmations, event notifications) |
 | OpenFin8:BR | Brazil | Open Finance Brasil | designed (research complete) |
 | **OpenFin8:EU** | European Union | Berlin Group openFinance | serving - the XS2A consent + authorisation model (the four-state machine + the pre-step), the three SCA approach ceremonies, eIDAS QWAC/QSEALC secret-referenced trust + bank-by-bank DCR, PIS + signing baskets, AIS/PIIS + the honest extended services |
-| OpenFin8:AU | Australia | CDR | designed |
+| **OpenFin8:AU** | Australia | CDR | serving - the sharing-arrangement consent model with the 90-day reauthorisation rule, the CDR Register-mediated ceremony (PAR + PKCE + mTLS, Levels of Assurance, pairwise pseudonymous identifiers), the `{data, links, meta}` envelope + the CDR error/versioning rules, the banking and common data planes, and the mandated consumer consent dashboard + 90-day notification duties |
 
 ## How a bank composes the provider role
 
@@ -122,7 +124,7 @@ Sentin8:Storage (statement bytes), Sentin8:Flow (step execution).
 | [`OpenFin8/openfin8-uk`](https://github.com/OpenFin8/openfin8-uk) | the UK adapter (OB R/W API) |
 | [`OpenFin8/openfin8-br`](https://github.com/OpenFin8/openfin8-br) | the Brazil adapter (designed) |
 | [`OpenFin8/openfin8-eu`](https://github.com/OpenFin8/openfin8-eu) | the EU adapter (XS2A) |
-| [`OpenFin8/openfin8-au`](https://github.com/OpenFin8/openfin8-au) | the Australia adapter (designed) |
+| [`OpenFin8/openfin8-au`](https://github.com/OpenFin8/openfin8-au) | the Australia adapter (CDR) |
 | [`OpenFin8/openfin8-eopenca`](https://github.com/OpenFin8/openfin8-eopenca) | eOpenCA - the recipient app (formerly bank8's eFintech) |
 | [`OpenFin8/openfin8-e2e`](https://github.com/OpenFin8/openfin8-e2e) | the recipient-journey e2e suite |
 
