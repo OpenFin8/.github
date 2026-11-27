@@ -2,7 +2,7 @@
 
 **Secure Post-Quantum-Safe Consent-First Open Finance Platform That Heals and Scales Itself.**
 
-**Built on [Sentin8](https://sentin8.dev), which is [OpenID Certified](https://sentin8.dev/certification)** - the platform underneath this vertical is certified by the OpenID Foundation across OpenID Connect, FAPI 1.0/2.0, CIBA, OpenID4VP and OpenID4VCI (HAIP).
+**Built on [Sentin8](https://sentin8.dev), which is [OpenID Certified](https://sentin8.dev/certification)** - the platform underneath this vertical is certified by the OpenID Foundation.
 
 **Website: [openfin8.dev](https://openfin8.dev/)** - the full documentation:
 per-market product pages, the generated API references, the kernel SDK
