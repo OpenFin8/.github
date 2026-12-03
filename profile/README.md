@@ -1,6 +1,6 @@
 # OpenFin8 - Open Finance Vertical
 
-**Secure Post-Quantum-Safe Consent-First Open Finance Platform That Heals and Scales Itself.**
+**Autonomous, Quantum-Safe, Ultra-Low-Latency Open Finance** - consent first, every time.
 
 **Built on [Sentin8](https://sentin8.dev), which is [OpenID Certified](https://sentin8.dev/certification)** - the platform underneath this vertical is certified by the OpenID Foundation.
 
